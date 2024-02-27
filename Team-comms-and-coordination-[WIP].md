@@ -1,0 +1,5 @@
+- The team primarily communicates via a Discord server
+- We have a google calendar that we use for scheduling organising events
+- We have a syncronous meeting from time to time. This can be as often as once per week 
+- project management tools: 
+- anything else?
